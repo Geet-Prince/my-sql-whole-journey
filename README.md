@@ -40,3 +40,12 @@ This journey reflects a structured approach to mastering SQL:
 4. Answering specific questions through targeted queries (the `q*.sql` files).
 
 Feel free to explore, run the queries, and modify them to further your own understanding of SQL!
+
+## 🎓 Credits & Sources
+
+The data, structure, and foundational concepts demonstrated in this repository were sourced from the following comprehensive tutorial:
+
+- **Video Tutorial:** [Learn SQL Beginner to Advanced in Under 4 Hours](https://www.youtube.com/watch?v=OT1RErkfLNQ&t=1277s)
+- **Creator:** Alex The Analyst
+
+Additionally, all targeted practice questions and problem sets found in this repository were generated using **ChatGPT** to reinforce and test the learned concepts.
